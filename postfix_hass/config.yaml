@@ -1,5 +1,5 @@
 ---
-version: 3.11.8-ha3
+version: 3.11.8-ha3-fix1
 slug: postfix_hass
 name: Postfix
 description: Full-featured Postfix SMTP server with relay, TLS and SASL support
@@ -28,11 +28,6 @@ options:
   network:
     inet_interfaces: all
     inet_protocols: ipv4
-  tls:
-    smtpd_cert_file: /ssl/fullchain.pem
-    smtpd_key_file: /ssl/privkey.pem
-    smtp_cert_file: /ssl/fullchain.pem
-    smtp_key_file: /ssl/privkey.pem
   ports:
     submission_enabled: false
     smtps_enabled: false
