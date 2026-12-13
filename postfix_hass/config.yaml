@@ -11,7 +11,7 @@ init: false
 startup: services
 map:
   - ssl
-  - share
+  - share:rw
   - config:rw
 ports:
   25/tcp: 25
